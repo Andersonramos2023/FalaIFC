@@ -1,0 +1,62 @@
+@import './base.css';
+
+html{
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  line-height: 1.5;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+  transition: background-color 0.3s;
+  transition: all 0.3s ease-in-out;
+  transition: background-color 0.3s ease-in-out;
+}
+
+body {
+  height: 100vh;
+  background-color: #000;
+   background-color: var(--bg-color);
+  color: white;
+
+
+}
+
+:root {
+  --bg-color: #000;
+  --circle-color: #000;
+}
+
+body.informatica {
+  --bg-color: #000;
+  --circle-color: #0090E3;
+}
+
+body.quimica {
+  --bg-color: #000;
+  --circle-color: #6A00FF;
+}
+
+body.agropecuaria {
+  --bg-color: #000;
+  --circle-color: #00B84F	;
+}
+
+.circleFunfo  {
+  width: 450px;
+  height: 450px;
+  border-radius: 50%;
+  background-color: var(--circle-color);
+  mask-image: radial-gradient(circle, black 5%, transparent 50%);
+
+ -webkit-mask-image: radial-gradient(circle, black 5%, transparent 50%);
+
+  transform: scale(7.5);
+  position: fixed;
+  top: 90%;
+  right: 100%;
+  bottom: -50%;
+  z-index: -1;
+}
